@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="app.css">
+    <title>Pomodoro Timer</title>
+</head>
+<body>
+    <div class="container">
+        <h3 class="pomo-head">Pomodoro Timer</h3>
+        <h1 class="timer-head" id="timer-display"> 25:00</h1>
+        <div class="function-container">
+            <button class="start-btn btn" onclick="startTimer()"> Start </button>
+            <button class="stop-btn btn " onclick="stopTimer()"> Stop </button>
+            <button class="reset-btn btn" onclick="resetTimer()"> Reset</button>
+        </div>
+        <div class="break-container">
+            <button class="short-break-btn btn" onclick="updateShortBreakDisplay()">Short break</button>
+            <button class="long-break-btn btn" onclick="updateLongBreakDisplay()">Long break</button>
+        </div>
+    </div>
+    <script src="inndex.js"></script>
+</body>
+</html>
